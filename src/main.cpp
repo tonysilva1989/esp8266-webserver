@@ -13,9 +13,9 @@
 const char* ssid = "MVT-TONY";
 const char* password = "<tony0889>";
 
-const char* mqtt_user = "esp32_sensor";  
+const char* mqtt_user = "mqtt_user";  
 const char* mqtt_pass = "123";    
-const char* mqtt_server = "192.168.0.11"; // IP do laptop servidor
+const char* mqtt_server = "192.168.0.100"; // IP do laptop servidor
 
 #define DHTPIN 12     // D6 Digital pin connected to the DHT sensor
 #define DHTTYPE DHT11
